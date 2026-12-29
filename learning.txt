@@ -1,0 +1,6 @@
+My Git learning journey.
+
+Day 1:
+- Installed Git
+- Installed GitHub CLI
+- Installed GitHub Desktop
