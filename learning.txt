@@ -6,3 +6,8 @@ Day 1:
 - Installed GitHub Desktop
 - Learning Git branches.
 - Currently working on feature-1.
+
+Day 2:
+- Learned branching
+- Learned merging
+- Learning pull requests
