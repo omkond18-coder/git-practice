@@ -52,3 +52,7 @@ hands-on exercises.
 
 Om
 
+
+
+This is a practice change for Git revert.
+
