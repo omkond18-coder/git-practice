@@ -54,5 +54,5 @@ Om
 
 
 
-This is a practice change for Git revert.
+This is a temporary change for Git revert practice.
 
