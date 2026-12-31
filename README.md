@@ -54,5 +54,5 @@ Om
 
 
 
-This is a temporary change for Git revert practice.
+This is my unfinished work for Git stash practice.
 
